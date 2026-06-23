@@ -1,0 +1,24 @@
+# Virtual Environment
+bo_app/
+.venv/
+venv/
+env/
+
+# Python caching and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Streamlit local configuration and logs
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Data files (Optional: uncomment if you don't want to track your CSV datasets in Git)
+#.csv
+#.xlsx
