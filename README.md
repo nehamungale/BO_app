@@ -29,8 +29,8 @@ Built on [BoTorch](https://botorch.org/) with a Gaussian Process surrogate model
 ### Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/bo_app.git
-cd bo_app
+git clone https://github.com/nehamungale/BO_app.git
+cd BO_app
 pip install -r requirements.txt
 ```
 
